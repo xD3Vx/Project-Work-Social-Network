@@ -86,8 +86,13 @@
     }
   },
   "schema": {
-    "columns": [],
-    "userModified": true
+    "columns": [
+      {"name":"Age","type":"bigint"},
+      {"name":"Estimated Salary","type":"bigint"},
+      {"name":"Purchased","type":"bigint"},
+      {"name":"Predicted_Purchase","type":"bigint"}
+    ],
+    "userModified": false
   },
   "typeSystemVersion": "V2",
   "dkuProperties": [],
