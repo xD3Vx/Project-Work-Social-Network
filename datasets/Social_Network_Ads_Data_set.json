@@ -54,7 +54,6 @@
   },
   "tags": [],
   "params": {
-    "uploadBoxId": "0882f8182084478c7126c80054341b77698f4cbfaf18410055a4d514208f1bad",
     "uploadConnection": "Default (in DSS data dir.)",
     "notReadyIfEmpty": false,
     "sheetName": "Social_Network_Ads",
