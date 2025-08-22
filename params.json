@@ -143,6 +143,7 @@
   },
   "name": "SocialNetworkAds_KNN",
   "projectStatus": "Sandbox",
+  "imgPattern": 4,
   "metrics": {
     "probes": [],
     "engineConfig": {
@@ -205,6 +206,7 @@
     },
     "lastModifiedOn": 1753007285062
   },
+  "description": "save\n",
   "shortDesc": "The project *SocialNetworkAds_KNN* was created by dev chadalwada on Jul 20th 2025",
   "tags": [],
   "customFields": {},
